@@ -1,0 +1,12 @@
+# ローカルの環境設定・認証情報（公開用の記入例は除く）
+.env
+.env.*
+!.env.example
+secrets.*
+!secrets.example.*
+wifi_credentials.*
+
+# OSが生成するファイル
+.DS_Store
+Thumbs.db
+Desktop.ini
